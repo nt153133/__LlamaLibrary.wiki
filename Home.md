@@ -1,1 +1,1 @@
-Welcome to the __LlamaLibrary wiki!
+Welcome to the LlamaLibrary wiki!
