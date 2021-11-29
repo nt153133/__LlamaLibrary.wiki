@@ -26,12 +26,16 @@ This BotBase will remove Materia from the selected item for you.
 Select the item from the drop down and then hit the Remove All Materia button to remove the materia from the item. Keep in mind removing materia can result in a loss of the materia.
 
 ## Inventory
-I have no clue what this does.
+This BotBase does a few things:
+
+* Reduce All - Reduces anything in your eventory that the action Aetherial Reduction can be performed on.
+* Extract Materia - Extracts Materia from any item in your inventory that has reached 100% spirit bound status.
+* Open All Coffers - Opens any coffers in your inventory.
+* Desynth - Desynth all trust gear and fish in your inventory.
+
 
 ## Custom Deliveries
 This BotBase will attempt to do Customer Deliveries using Lisbeth for you. It will go down the list completing them in the following order if you are not maxed with that NPC as long as the weekly allowance allows.
-
-You need to have Customer Deliveries unlocked for this to work. DomesticWarlord86 has a profile to complete those quests: [[OrderBot] Unlock Custom Deliveries.xml](https://github.com/domesticwarlord86/RebornProfiles/blob/main/Questing%20Profiles/Content%20Unlocks/%5BOrderBot%5D%20Unlock%20Custom%20Deliveries.xml)
 
 1. Ehll Tou
 2. Kai-Shirr
@@ -40,3 +44,15 @@ You need to have Customer Deliveries unlocked for this to work. DomesticWarlord8
 5. M'Naago
 6. Zhloe Aliapoh
 
+You need to have Customer Deliveries unlocked for this to work. DomesticWarlord86 has a profile to complete those quests: [[OrderBot] Unlock Custom Deliveries.xml](https://github.com/domesticwarlord86/RebornProfiles/blob/main/Questing%20Profiles/Content%20Unlocks/%5BOrderBot%5D%20Unlock%20Custom%20Deliveries.xml)
+
+## GC Turnin
+Does the crafting/gathering daily GC turn-ins using Lisbeth.
+
+## Housing
+Goes from housing zone to housing zone and checks the wards for houses for sale. When it finishes it'll print out the list of plots for sale in the console/log.
+
+## FCWorkShop
+Start this from within your FC Workshop. Turns in any items the player has in their inventory that match the current FC Workshop craft. Does not create the items
+
+You can find a list of .json files to import into Lisbeth to gather/craft the items at [LisbethFC Crafting](https://github.com/nt153133/LisbethFC_Crafting)
