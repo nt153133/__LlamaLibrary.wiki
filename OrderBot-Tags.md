@@ -9,7 +9,11 @@ Used to basically hit the "Recommended Gear" button in your character pane. `Upd
 ```
 
 ## AutoInventoryEquip
-Attempts to find the best gear from your inventory and equips it manually. Used basically for Tuck's profiles.
+AutoEquip only uses the Recommended Gear button in the character sheet, and thus, only what's currently in your armory chest. AutoInventoryEquip will also try to equip items in your inventory, based off of item stat weighting, and then optionally also use the recommended gear dialogue in case the weighting made it decide stupidly. `UpdateGearSet` and `RecommendEquip` both default to true.
+
+```xml
+<AutoInventoryEquip UpdateGearSet="True" RecommendEquip="True"/">
+```
 
 ## AutoLisbethEquip
 Used to basically hit the "Recommended Gear" button in your character pane... but does it through Lisbeth for some reason?
