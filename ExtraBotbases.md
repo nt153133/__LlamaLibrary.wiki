@@ -6,7 +6,7 @@ Llama Utilities botbase for RebornBuddy along with LL orderbot tags
 ### GCExpertGrind
 This botbase will craft the set item using Lisbeth and turn it in until Max Seals. It can also be used to just turn in every item in your inventory.
 
-#### Settings
+**Settings**
 * AcceptedRisk - By setting this to True you are accepting that any item in your inventory could potentially be turned in to your GC for seals. If you don't want it destroyed, deposit it somewhere else. You must set this to True for the Botbase to work. 
 * Craft - Set this to True if you want the Botbase to craft the item with Lisbeth rather than just turning in the items in your inventory.
 * ItemId - This is the Item ID of the item you want Lisbeth to create for seals.
