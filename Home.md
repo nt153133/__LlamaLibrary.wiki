@@ -2,8 +2,17 @@ Welcome to the LlamaLibrary wiki!
 
 ## Table of Contents  
 ### BotBases
-* [Llama Utilites](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities)
-* [ExtraBotbases](https://github.com/nt153133/__LlamaLibrary/wiki/ExtraBotbases)
+* [Daily Hunts](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#daily-hunts)
+* [Retainers](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#retainers)
+* [Materia](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#materia)
+* [Inventory](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#inventory)
+* [Custom Deliveries](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#custom-deliveries)
+* [GC Turnins](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#gc-turnin)
+* [Housing](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#housing)
+* [FCWorkshop](https://github.com/nt153133/__LlamaLibrary/wiki/Llama-Utilities#fcworkshop)
+* [GCExpertGrind](https://github.com/nt153133/__LlamaLibrary/wiki/ExtraBotbases#gcexpertgrind)
+* [Ishgard Handin](https://github.com/nt153133/__LlamaLibrary/wiki/ExtraBotbases#ishgard-handin)
+* [Out On A Limb](https://github.com/nt153133/__LlamaLibrary/wiki/ExtraBotbases#out-on-a-limb)
   
  
 ### OrderBot Tags
