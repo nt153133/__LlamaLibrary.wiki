@@ -17,3 +17,10 @@ Used to basically hit the "Recommended Gear" button in your character pane... bu
 ```xml
 <AutoLisbethEquip/">
 ```
+
+## BasicTreasureFight
+Used to travel to the specified location via Lisbeth, use the Dig command to locate the chest, opens the chest, fights the mobs, then opens the chest again. Only designed to be used with Mystery Maps for Zodiac Weapons profile and has not been tested with any other map types.
+
+```xml
+<BasicTreasureFight XYZ="-537.988, 65.3513, 103.668" ZoneId="148" SubZoneId="102" />
+```
