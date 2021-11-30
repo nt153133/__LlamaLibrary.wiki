@@ -4,7 +4,7 @@ Here you will find a run down of the various BotBases located in the Settings of
 ## Retainers
 This BotBase will go cycle through your retainers and deposit any items from player to retainer that the retainer already has. I.E. if the player has Walnut Logs and the retainer has a stack of 23 it will move the players stack to the retainer. It will also combine item stacks between retainers, for example if 2 different both has stacks of Walnut Logs it will take it out of 1 retainer to put it in the other. Also collects gil from each retainer. Each of these settings can be turned on/off in settings.
 
-### Settings
+**Settings**
 * DebugLogging - Used for dev purposes, typically leave this false.
 * DepositFromPlayer - Whether or not to deposit items from the player's inventory into the retainer's inventory when the BotBase finds a match. Typically leave this True.
 * DepositFromSaddleBags - Whether or not to deposit items from the chocobo saddlebags into the retainer's inventory when the BotBase finds a match. Typically leave this False.
@@ -15,7 +15,7 @@ This BotBase will go cycle through your retainers and deposit any items from pla
 ## Daily Hunts
 This BotBase will complete hunts for you. Only the solo hunts
 
-### Settings
+**Settings**
 * ARRHunts - This will do the original ARR Hunts. Default to True.
 * NutClanHunts - This will do the Nutsy Clan Hunts from Shadowbringers. Default to True.
 * VeteranClanHunts - This will do the Veteran Clan Hunts from Stormblood. Default to True.
