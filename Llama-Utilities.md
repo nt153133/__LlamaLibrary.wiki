@@ -17,6 +17,7 @@ This BotBase will complete hunts for you. Only the solo hunts
 
 **Settings**
 * ARRHunts - This will do the original ARR Hunts. Default to True.
+* Clan Hunts - This will do the Clan Hunts from Heavensward. Default to True.
 * NutClanHunts - This will do the Nutsy Clan Hunts from Shadowbringers. Default to True.
 * VeteranClanHunts - This will do the Veteran Clan Hunts from Stormblood. Default to True.
 
