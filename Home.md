@@ -7,3 +7,4 @@ Welcome to the LlamaLibrary wiki!
   
  
 ### OrderBot Tags
+* [AutoEquip](https://github.com/nt153133/__LlamaLibrary/wiki/OrderBot-Tags#autoequip)
