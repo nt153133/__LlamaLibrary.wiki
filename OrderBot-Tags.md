@@ -29,6 +29,19 @@ Used to travel to the specified location via Lisbeth, use the Dig command to loc
 <BasicTreasureFight XYZ="-537.988, 65.3513, 103.668" ZoneId="148" SubZoneId="102" />
 ```
 
+## LLClimbHill
+Blindly walks off-mesh from `Start` point to `End` point, jumping when LOS blockers detected. LL version adds `SpamJump` and `ForceDismount` options.
+
+```xml
+<LLClimbHill Start="100, 0, 100" End="200, 0, 200" SpamJump="true" ForceDismount="true" />
+```
+
+- **Start:** Starting position.
+- **End:** Ending position.
+- **Distance:** Movement accuracy; how close to `Start` and `End` counts as arriving there.
+- **SpamJump:** `true` to always be jumping instead of only when blocked. Useful when player gets stuck without jumping as expected.
+- **ForceDismount:** `true` to dismount before moving between `Start` and `End`.
+
 ## ClimbSpiral
 Automatically climbs the large spiral staircases in the Carrotorium in Mare Lamentorum. Default values will handle the "small" 6-step staircases, but can be adjusted to work with any size staircase.
 
@@ -36,10 +49,10 @@ Automatically climbs the large spiral staircases in the Carrotorium in Mare Lame
 <ClimbSpiral XYZ="-449.92, -168, -623.87" StartHeading="2.79" Radians="0.125" Count="7" StepDistance="6.1" StepHeight="1.468" Timeout="12500" />
 ```
 
-- **XYZ**: Starting position right against the bottom step.
-- **StartHeading**: Starting facing, in radians. Should face the center of the bottom step.
-- **Clockwise**: `true` if the staircase spirals up clockwise, else `false` for counter-clockwise.
-- **Count**: Number of steps in the staircase.
-- **StepHeight**: Vertical distance between stairs. Measure by subtracting player's Y value between two steps.
-- **StepDistance**: Horizontal distance across one step. Measure with Distance2D() from edge to next step.
-- **Timeout**: Maximum time to try climbing staircase, in milliseconds. Bot will stop entirely if exceeded.
+- **XYZ:** Starting position right against the bottom step.
+- **StartHeading:** Starting facing, in radians. Should face the center of the bottom step.
+- **Clockwise:** `true` if the staircase spirals up clockwise, else `false` for counter-clockwise.
+- **Count:** Number of steps in the staircase.
+- **StepHeight:** Vertical distance between stairs. Measure by subtracting player's Y value between two steps.
+- **StepDistance:** Horizontal distance across one step. Measure with Distance2D() from edge to next step.
+- **Timeout:** Maximum time to try climbing staircase, in milliseconds. Bot will stop entirely if exceeded.
