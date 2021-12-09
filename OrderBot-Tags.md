@@ -29,19 +29,6 @@ Used to travel to the specified location via Lisbeth, use the Dig command to loc
 <BasicTreasureFight XYZ="-537.988, 65.3513, 103.668" ZoneId="148" SubZoneId="102" />
 ```
 
-## LLClimbHill
-Blindly walks off-mesh from `Start` point to `End` point, jumping when LOS blockers detected. LL version adds `SpamJump` and `ForceDismount` options.
-
-```xml
-<LLClimbHill Start="100, 0, 100" End="200, 0, 200" SpamJump="true" ForceDismount="true" />
-```
-
-- **Start:** Starting position.
-- **End:** Ending position.
-- **Distance:** Movement accuracy; how close to `Start` and `End` counts as arriving there.
-- **SpamJump:** `true` to continuously jump instead of only when blocked. Useful when stuck without expected jumps.
-- **ForceDismount:** `true` to dismount before moving between `Start` and `End`.
-
 ## ClimbSpiral
 Automatically climbs the large spiral staircases in the Carrotorium in Mare Lamentorum. Default values will handle the "small" 6-step staircases, but can be adjusted to work with any size staircase.
 
@@ -56,3 +43,16 @@ Automatically climbs the large spiral staircases in the Carrotorium in Mare Lame
 - **StepHeight:** Vertical distance between stairs. Measure by subtracting player's Y value between two steps.
 - **StepDistance:** Horizontal distance across one step. Measure with Distance2D() from edge to next step.
 - **Timeout:** Maximum time to try climbing staircase, in milliseconds. Bot will stop entirely if exceeded.
+
+## LLClimbHill
+Blindly walks off-mesh from `Start` point to `End` point, jumping when LOS blockers detected. LL version adds `SpamJump` and `ForceDismount` options.
+
+```xml
+<LLClimbHill Start="100, 0, 100" End="200, 0, 200" SpamJump="true" ForceDismount="true" />
+```
+
+- **Start:** Starting position.
+- **End:** Ending position.
+- **Distance:** Movement accuracy; how close to `Start` and `End` counts as arriving there.
+- **SpamJump:** `true` to continuously jump instead of only when blocked. Useful when stuck without expected jumps.
+- **ForceDismount:** `true` to dismount before moving between `Start` and `End`.
