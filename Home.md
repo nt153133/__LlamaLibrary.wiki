@@ -17,3 +17,8 @@ Welcome to the LlamaLibrary wiki!
  
 ### OrderBot Tags
 * [AutoEquip](https://github.com/nt153133/__LlamaLibrary/wiki/OrderBot-Tags#autoequip)
+* [AutoInventoryEquip](https://github.com/nt153133/__LlamaLibrary/wiki/OrderBot-Tags#autoinventoryequip)
+* [AutoLisbethEquip](https://github.com/nt153133/__LlamaLibrary/wiki/OrderBot-Tags#autolisbethequip)
+* [BasicTreasureFight](https://github.com/nt153133/__LlamaLibrary/wiki/OrderBot-Tags#basictreasurefight)
+* [ClimbSpiral](https://github.com/nt153133/__LlamaLibrary/wiki/OrderBot-Tags#climbspiral)
+* [LLClimbHill](https://github.com/nt153133/__LlamaLibrary/wiki/OrderBot-Tags#llclimbhill)
