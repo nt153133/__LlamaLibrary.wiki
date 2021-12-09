@@ -39,7 +39,7 @@ Blindly walks off-mesh from `Start` point to `End` point, jumping when LOS block
 - **Start:** Starting position.
 - **End:** Ending position.
 - **Distance:** Movement accuracy; how close to `Start` and `End` counts as arriving there.
-- **SpamJump:** `true` to always be jumping instead of only when blocked. Useful when player gets stuck without jumping as expected.
+- **SpamJump:** `true` to continuously jump instead of only when blocked. Useful when stuck without expected jumps.
 - **ForceDismount:** `true` to dismount before moving between `Start` and `End`.
 
 ## ClimbSpiral
